@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>365 Bible Study</title><meta name="description" content="قصتين كل يوم من الكتاب المقدس، على مدار سنة">
+<meta property="og:title" content="365 Bible Study"><meta property="og:description" content="قصتين كل يوم من الكتاب المقدس، على مدار سنة"><meta property="og:image" content="https://365-bible-study.github.io/icon.png">
+<link rel="icon" href="icon.png"><style>
+*{box-sizing:border-box;margin:0}body{min-height:100vh;min-height:100dvh;background:linear-gradient(#0a4fa0,#07396b 60%);color:#fff;font:18px/1.8 Tahoma,"Geeza Pro","Segoe UI",sans-serif;display:grid;place-items:center;padding:32px 20px}
+main{max-width:460px;width:100%;text-align:center}img{width:116px;height:116px;border-radius:26px;box-shadow:0 10px 30px #0006}h1{font-size:32px;line-height:1.3;margin-top:20px}
+.b{display:block;background:#fff;color:#07396b;font-weight:700;font-size:20px;text-decoration:none;padding:14px;border-radius:16px;margin:26px 0 10px}.b:focus-visible{outline:3px solid #6fe3ff;outline-offset:3px}
+small{font-size:15px;color:#cfe6ff}ol{text-align:right;padding:18px 40px 18px 18px;margin-top:24px;background:#ffffff14;border-radius:16px;font-size:16px}[hidden]{display:none}#st{min-height:1.8em}
+</style></head><body><main><img src="icon.png" alt=""><h1 dir="ltr">365 Bible Study</h1><p>قصتين كل يوم من الكتاب المقدس، على مدار سنة</p>
+<div id="droid"><a class="b" id="get" href="https://github.com/365-bible-study/365-bible-study.github.io/releases/latest/download/365-bible-study.apk">نزّل على أندرويد</a><small>نسخة تجريبية، حوالي ١٠٥ ميجا</small><p id="st" role="status"></p>
+<ol><li>لما التنزيل يخلص، افتح الملف.</li><li>لو الموبايل سألك، اسمح بالتسطيب من المتصفح.</li><li>دوس «تثبيت»، وافتح الأبلكيشن.</li></ol></div>
+<p id="apple" hidden style="margin-top:26px">نسخة الآيفون لسه بتتجهّز. افتح اللينك ده من موبايل أندرويد دلوقتي.</p></main>
+<script>
+const u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||/Mac/.test(u)&&navigator.maxTouchPoints>1;
+if(ios){droid.hidden=true;apple.hidden=false}
+else if(/Android/.test(u)&&!sessionStorage.dl){sessionStorage.dl=1;st.textContent='التنزيل هيبدأ لوحده…';setTimeout(()=>{location.href=get.href;st.textContent='لو التنزيل مابدأش، دوس الزرار.'},1200)}
+</script></body></html>
