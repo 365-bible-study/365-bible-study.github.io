@@ -9,10 +9,12 @@ main{max-width:460px;width:100%;text-align:center}img{width:116px;height:116px;b
 small{font-size:15px;color:#cfe6ff}ol{text-align:right;padding:18px 40px 18px 18px;margin-top:24px;background:#ffffff14;border-radius:16px;font-size:16px}[hidden]{display:none}#st{min-height:1.8em}
 </style></head><body><main><img src="icon.png" alt=""><h1 dir="ltr">365 Bible Study</h1><p>قصتين كل يوم من الكتاب المقدس، على مدار سنة</p>
 <div id="droid"><a class="b" id="get" href="https://github.com/365-bible-study/365-bible-study.github.io/releases/latest/download/365-bible-study.apk">نزّل على أندرويد</a><small>نسخة تجريبية، حوالي ١٠٥ ميجا</small><p id="st" role="status"></p>
-<ol><li>لما التنزيل يخلص، افتح الملف.</li><li>لو الموبايل سألك، اسمح بالتسطيب من المتصفح.</li><li>دوس «تثبيت»، وافتح الأبلكيشن.</li></ol></div>
+<ol><li>لما التنزيل يخلص، افتح الملف<span id="fn"></span>. لو عندك ملف أقدم من قبل كده، ماتفتحوش.</li><li>لو الموبايل سألك، اسمح بالتسطيب من المتصفح.</li><li>دوس «تثبيت»، وافتح الأبلكيشن.</li></ol></div>
 <div id="apple" hidden><a class="b" href="iphone.html">افتح نسخة الآيفون</a></div></main>
 <script>
 const u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||/Mac/.test(u)&&navigator.maxTouchPoints>1;
 if(ios){droid.hidden=true;apple.hidden=false}
-else if(/Android/.test(u)&&!sessionStorage.dl){sessionStorage.dl=1;st.textContent='التنزيل هيبدأ لوحده…';setTimeout(()=>{location.href=get.href;st.textContent='لو التنزيل مابدأش، دوس الزرار.'},1200)}
+else(async()=>{const c=new AbortController;setTimeout(()=>c.abort(),4000);
+try{const v='1.0.'+ +(await(await fetch('version.json?'+Date.now(),{cache:'no-store',signal:c.signal})).json()).v,f='365-bible-study-'+v+'.apk',b=document.createElement('bdi');get.href='https://github.com/365-bible-study/365-bible-study.github.io/releases/download/v'+v+'/'+f;get.textContent='نزّل النسخة '+v;b.dir='ltr';b.textContent=f;fn.append(' اللي اسمه ',b)}catch(e){}
+if(/Android/.test(u)&&!sessionStorage.dl){sessionStorage.dl=1;st.textContent='التنزيل هيبدأ لوحده…';setTimeout(()=>{location.href=get.href;st.textContent='لو التنزيل مابدأش، دوس الزرار.'},1200)}})()
 </script></body></html>

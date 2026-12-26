@@ -15,4 +15,5 @@ jobs:
           cat part-* > 365-bible-study.apk
           echo "$(cat sha256)  365-bible-study.apk" | sha256sum -c
           V=$(cat version)
-          gh release create "v$V" 365-bible-study.apk --target main --latest --title "365 Bible Study $V" --notes "نسخة تجريبية لأندرويد"
+          cp 365-bible-study.apk "365-bible-study-$V.apk"
+          gh release create "v$V" "365-bible-study-$V.apk" 365-bible-study.apk --target main --latest --title "365 Bible Study $V" --notes "نسخة تجريبية لأندرويد"
